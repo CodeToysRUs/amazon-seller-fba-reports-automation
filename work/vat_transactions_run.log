@@ -1,0 +1,900 @@
+[2026-06-27 07:57:17] starting VAT Transactions Report store: KKaccessory-UK-EU (attempt 1/2)
+[2026-06-27 07:57:54] KKaccessory-UK-EU: session fingerprint {"browserName":"KKaccessory-UK-EU","browserId":"26733176359918","browserOauth":"QpYz/d/iKY6M77gPDIqKAw==","browserIp":"176.58.100.240","siteId":"4","platformId":"1","storeUsername":"kkaccessory@aliyun.com","tags":"KKA"}
+[2026-06-27 07:57:54] KKaccessory-UK-EU: using existing Amazon tab https://sellercentral.amazon.co.uk/ap/signin?openid.pape.preferred_auth_policies=Policy15&openid.pape.max_auth_age=300&openid.return_to=https%3A%2F%2Fsellercentral.amazon.co.uk%2Fhome&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=sc_uk_amazon_v2&openid.mode=checkid_setup&intercept=false&language=en_GB&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=sc_amazon_v3_unified&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&ssoResponse=eyJ6aXAiOiJERUYiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiQTI1NktXIn0.HEMUXtzxEQy_Z8X6XuRbIekeGD4Eu5RSi4khB-NIzaMWoZY8qlD1xA.nmoo471vriRTvX1J.GE8_7bTMNpBH7zv9I96j8B8-et9rK6V30rysb0xb4RKdyKTcWFpsjVMT8t-4DeBgUvq_EZ0k8rhNGQ_8ZWThO6iedNoXEFYlQ8FyHPQRM1dxEFGqHLcskMErJIA7GlqmOnLAYlA-PIb4uzpumO3YN3xwD0hUFHruyUXdcxDYyDEhaIYJzyD-mhWTIrh4pxKPnLIyqo7sGg.0p82oh5x9ib30pU3n4WPrg
+[2026-06-27 07:57:59] KKaccessory-UK-EU: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 07:58:00] KKaccessory-UK-EU: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 07:58:04] KKaccessory-UK-EU: handling Amazon login/verification page (step 2, no title)
+[2026-06-27 07:58:06] KKaccessory-UK-EU: handling Amazon login/verification page (step 3, Amazon Sign In)
+[2026-06-27 07:58:11] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, no title)
+[2026-06-27 07:58:12] KKaccessory-UK-EU: handling Amazon login/verification page (step 5, Two-Step Verification)
+[2026-06-27 07:58:17] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 07:58:35] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 07:59:50] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 07:59:56] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT_BY_AMAZON/1
+[2026-06-27 08:00:01] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FBA/1
+[2026-06-27 08:00:06] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral
+[2026-06-27 08:00:15] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/hz/reports/fulfillment
+[2026-06-27 08:00:19] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/gp/ssof/reports/search.html
+[2026-06-27 08:00:25] KKaccessory-UK-EU: opened Seller Central menu: Menu
+[2026-06-27 08:00:27] KKaccessory-UK-EU: clicked Fulfilment by Amazon: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:00:28] KKaccessory-UK-EU: clicked Amazon VAT Transactions Report: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:00:30] kka_vat_transactions_navigation_attempt_1: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_1.json
+[2026-06-27 08:00:30] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 08:00:35] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT_BY_AMAZON/1
+[2026-06-27 08:00:40] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FBA/1
+[2026-06-27 08:00:46] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral
+[2026-06-27 08:00:51] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/hz/reports/fulfillment
+[2026-06-27 08:00:55] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/gp/ssof/reports/search.html
+[2026-06-27 08:01:01] KKaccessory-UK-EU: opened Seller Central menu: Menu
+[2026-06-27 08:01:02] KKaccessory-UK-EU: clicked Fulfilment by Amazon: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:01:04] KKaccessory-UK-EU: clicked Amazon VAT Transactions Report: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:01:06] kka_vat_transactions_navigation_attempt_2: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_2.json
+[2026-06-27 08:01:06] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 08:01:11] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT_BY_AMAZON/1
+[2026-06-27 08:01:16] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FBA/1
+[2026-06-27 08:01:22] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral
+[2026-06-27 08:01:27] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/hz/reports/fulfillment
+[2026-06-27 08:01:31] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/gp/ssof/reports/search.html
+[2026-06-27 08:01:36] KKaccessory-UK-EU: opened Seller Central menu: Menu
+[2026-06-27 08:01:37] KKaccessory-UK-EU: clicked Fulfilment by Amazon: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:01:39] KKaccessory-UK-EU: clicked Amazon VAT Transactions Report: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-fulfilled inventory
+Manage shipments
+Send to Amazon
+Supply chain reports
+Orders
+Workspace
+Manage orders
+Manage returns
+Resolve claims
+Order reports
+Finance
+Workspace
+Manage payments
+Manage taxes
+Analyse sales and cost
+Finance reports
+Marketing
+Workspace
+Manage promotions and deals
+Brand analytics
+Ads console
+Manage stores
+Account health
+Manage account health
+KKaccessory
+United Kingdom
+Account health
+Healthy
+Payments
+Manage All Inventory
+Manage Orders
+Create MCF Order
+Campaign Manager
+Customer Reviews
+Feedback Manager
+Fulfilment by Amazon
+Shipments
+Vouchers
+Account Health
+Reports Repository
+Brand Analytics
+Business Reports
+Price Discounts
+Add Products
+Deals
+Add Products via Upload
+Inventory Reports
+Upload and Manage Videos
+A+ Content Manager
+Brand Tailored Promotions
+✕
+Amazon Fulfilment Reports
+Learn more
+Welcome to Reports
+Favourite
+Amazon VAT Transactions Report
+Custom Report Builder
+Inventory
+Multi-Channel Fulfillment Inventory
+Inventory Ledger
+Dangerous Goods (DG) Status
+Restock Inventory
+Stranded Inventory
+Pan-European Eligibility: FBA ASINs
+Show more...
+Sales
+Outlet Deals
+Subscribe and Save Performance
+Amazon Fulfilled Shipments
+Amazon Fulfilled Shipments - Tax Invoicing
+Show more...
+Payments
+Fee Preview
+Inventory storage overage fees
+Monthly Storage Fees
+Returns Processing Fee (Non-Apparel & Non-Shoes)
+Show more...
+Customer Concessions
+FBA customer returns
+FBA Grade and Resell report
+Removals
+Recommended Removal
+Removal Order Detail
+Removal Shipment Detail
+Tax
+Amazon VAT Transactions Report
+EPR
+EPR Category Reports
+Compliance
+Carbon Emissions Report
+Amazon Global Logistics
+Fapiao statements
+Monthly debit statement
+Overview
+
+This information pertains to FBA Sellers only.
+
+Welcome to the Fulfilment Reports page. All fulfilment reports can be found in the left-hand column. Reports are split up into Inventory, Sales, Payments, Customer Concessions and Removals. Read below for informative tips and help on getting the most out of your reports.
+
+You can download reports as comma-separated values (.csv) or in text (.txt) format. Using .csv format will let you open reports in a spreadsheet. However, the leading zeros from MSKUs, ASINs and FNSKUs will be dropped. If you require the leading zeros, you can download the file in .txt format. For more information on how to import a .txt file, review the help content for the spreadsheet application that you use.
+
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+
+Recently Viewed
+Most Popular Reports
+What’s New
+Reconciling inventory
+Use the Inventory Ledger Report ‘Summary View’ to see the reconciled inventory with starting and ending balance for FNSKUs aggregated Daily/Weekly/Monthly, both at fulfilment centre and country level. Your ending inventory balance is calculated in the following way:
+Starting inventory balance + received inventory - customer orders + customer returns +/- adjustments - removals = ending inventory balance
+Define your starting inventory balance:
+Use the Inventory Ledger Report ‘Summary View’ to view the starting inventory balance that is determined from prior day/week/month’s ending inventory balance.
+Received inventory:
+Use the Inventory Ledger Report to identify inventory receipt credits to add to your starting inventory balance.
+Customer orders:
+Customer orders generally lead to deliveries reducing your overall inventory balance. Use the Customer Delivery Sales report to identify the delivered quantity of a SKU or set of SKUs in a given time period.
+Customer returns:
+Customer returns can add items back into your inventory pool. Use the FBA Customer Returns report to learn how many units of a SKU or set of SKUs have been returned and credited to your inventory balance in a given time period.
+Adjustments:
+Occasionally, adjustments are made to your inventory balance because of unexpected fulfilment centre or customer issues. Use the Inventory Ledger Report ‘Detailed View’ to track those adjustments.
+Reimbursements:
+Adjustments sometimes lead to a reimbursement. Use the Reimbursements report to see the items for which you have been reimbursed, and the Inventory Defect and Reimbursement Portal to effortlessly manage your reimbursements related to customer returns and warehouse damage.
+Removals:
+Submitting an order to remove inventory from the fulfilment centre will reduce your inventory balance. To see details about the quantity that was removed, use the Removal Delivery Detail report.
+Tips:
+The best way to reconcile inventory is to use the FNSKU field in each report.
+Detailed inventory transactions are tracked for the trailing 18 months.
+Inventory levels in aggregate are maintained indefinitely.
+To learn more about reimbursements, see the FBA lost and damaged inventory reimbursement policy
+For help with issues not addressed in the fulfilment reports, contact Seller Support
+Programme policies
+© 1999–2026, Amazon.com, Inc. or its affiliates
+Feedback
+[2026-06-27 08:01:41] kka_vat_transactions_navigation_attempt_3: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_3.json
+[2026-06-27 08:01:42] KKaccessory-UK-EU: attempt 1 failed, retrying with a fresh Purple Bird session: KKaccessory-UK-EU: unable to enter Amazon VAT Transactions Report page

@@ -334,11 +334,52 @@ async function clickVisibleTextCandidate(page, pattern, options = {}) {
       if (!rect.width || !rect.height || style.visibility === 'hidden' || style.display === 'none') continue;
       el.scrollIntoView({ block: 'center', inline: 'center' });
       el.click();
-      return { text, tag: el.tagName };
+      return { text: text.slice(0, 180), tag: el.tagName };
     }
     return null;
   }, source);
   if (result && options.logText) log(`${options.logText}: ${result.text}`);
+  return Boolean(result);
+}
+
+async function clickExactVisibleTextCandidate(page, exactText, options = {}) {
+  const result = await page.evaluate(textToMatch => {
+    const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
+    const visible = el => {
+      const rect = el.getBoundingClientRect();
+      const style = window.getComputedStyle(el);
+      return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
+    };
+    const nodes = [...document.querySelectorAll('a,button,[role="button"],li,span,div')];
+    const candidates = [];
+    for (const el of nodes) {
+      const text = clean(el.innerText || el.textContent || el.getAttribute('aria-label') || '');
+      if (text !== textToMatch || !visible(el)) continue;
+      const clickable = el.closest('a,button,[role="button"],li,[onclick]') || el;
+      const rect = clickable.getBoundingClientRect();
+      const tag = clickable.tagName.toLowerCase();
+      const href = clickable.getAttribute('href') || '';
+      const role = clickable.getAttribute('role') || '';
+      let score = rect.width * rect.height;
+      if (/report|tax|vat|download/i.test(href)) score -= 1000000;
+      if (tag === 'a' || tag === 'button' || role === 'button') score -= 500000;
+      if (tag === 'li') score -= 250000;
+      candidates.push({ el, clickable, text, tag, href, role, score });
+    }
+    candidates.sort((a, b) => a.score - b.score);
+    const chosen = candidates[0];
+    if (!chosen) return null;
+    chosen.clickable.scrollIntoView({ block: 'center', inline: 'center' });
+    chosen.clickable.click();
+    return {
+      text: chosen.text,
+      tag: chosen.tag,
+      href: chosen.href,
+      role: chosen.role,
+      score: chosen.score,
+    };
+  }, exactText).catch(() => null);
+  if (result && options.logText) log(`${options.logText}: ${result.text}${result.href ? ` (${result.href})` : ''}`);
   return Boolean(result);
 }
 
@@ -609,6 +650,12 @@ async function navigateViaSellerCentralUi(page, store) {
   await clickNavigationText(page, /^Reports$/i, `${store.displayName}: opened Reports menu`);
   await clickNavigationText(page, /Fulfilment by Amazon|Fulfillment by Amazon/i, `${store.displayName}: clicked Fulfilment by Amazon`);
   await clickNavigationText(page, /^Tax$/i, `${store.displayName}: opened Tax section`);
+  if (await clickExactVisibleTextCandidate(page, REPORT_NAME, { logText: `${store.displayName}: clicked exact Amazon VAT Transactions Report` })) {
+    await page.waitForLoadState('domcontentloaded', { timeout: 30000 }).catch(() => {});
+    await page.waitForLoadState('networkidle', { timeout: 12000 }).catch(() => {});
+    await sleep(2000);
+    return;
+  }
   await clickNavigationText(page, /Amazon VAT Transactions Report/i, `${store.displayName}: clicked Amazon VAT Transactions Report`);
 }
 
