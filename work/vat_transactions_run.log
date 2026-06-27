@@ -898,3 +898,92 @@ Programme policies
 Feedback
 [2026-06-27 08:01:41] kka_vat_transactions_navigation_attempt_3: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_3.json
 [2026-06-27 08:01:42] KKaccessory-UK-EU: attempt 1 failed, retrying with a fresh Purple Bird session: KKaccessory-UK-EU: unable to enter Amazon VAT Transactions Report page
+[2026-06-27 08:04:35] starting VAT Transactions Report store: KKaccessory-UK-EU (attempt 1/2)
+[2026-06-27 08:04:55] KKaccessory-UK-EU: session fingerprint {"browserName":"KKaccessory-UK-EU","browserId":"26733176359918","browserOauth":"QpYz/d/iKY6M77gPDIqKAw==","browserIp":"176.58.100.240","siteId":"4","platformId":"1","storeUsername":"kkaccessory@aliyun.com","tags":"KKA"}
+[2026-06-27 08:04:55] KKaccessory-UK-EU: created a clean Seller Central tab because existing tabs were extension pages
+[2026-06-27 08:05:04] KKaccessory-UK-EU: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 08:05:05] KKaccessory-UK-EU: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 08:05:10] KKaccessory-UK-EU: handling Amazon login/verification page (step 2, Amazon Sign In)
+[2026-06-27 08:05:15] KKaccessory-UK-EU: handling Amazon login/verification page (step 3, no title)
+[2026-06-27 08:05:17] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, Two-Step Verification)
+[2026-06-27 08:05:22] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 08:05:39] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 08:06:54] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 08:07:00] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT_BY_AMAZON/1
+[2026-06-27 08:07:05] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FBA/1
+[2026-06-27 08:07:10] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral
+[2026-06-27 08:07:15] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/hz/reports/fulfillment
+[2026-06-27 08:07:20] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/gp/ssof/reports/search.html
+[2026-06-27 08:07:25] KKaccessory-UK-EU: opened Seller Central menu: Menu
+[2026-06-27 08:07:26] KKaccessory-UK-EU: clicked Fulfilment by Amazon: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-f
+[2026-06-27 08:07:28] KKaccessory-UK-EU: clicked exact Amazon VAT Transactions Report: Amazon VAT Transactions Report (/reportcentral/VAT_TRANSACTION/1)
+[2026-06-27 08:07:30] kka_vat_transactions_navigation_attempt_1: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_1.json
+[2026-06-27 08:07:30] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 08:07:36] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT_BY_AMAZON/1
+[2026-06-27 08:07:41] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FBA/1
+[2026-06-27 08:07:47] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral
+[2026-06-27 08:07:52] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/hz/reports/fulfillment
+[2026-06-27 08:07:57] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/gp/ssof/reports/search.html
+[2026-06-27 08:08:02] KKaccessory-UK-EU: opened Seller Central menu: Menu
+[2026-06-27 08:08:04] KKaccessory-UK-EU: clicked Fulfilment by Amazon: Menu
+Products
+Workspace
+Add products
+Manage products
+Manage pricing
+Analyse reviews
+Research products
+Product reports
+Supply chain
+Workspace
+Manage Amazon inventory
+Manage seller-f
+[2026-06-27 08:08:05] KKaccessory-UK-EU: clicked exact Amazon VAT Transactions Report: Amazon VAT Transactions Report (/reportcentral/VAT_TRANSACTION/1)
+[2026-06-27 08:08:08] kka_vat_transactions_navigation_attempt_2: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_vat_transactions_navigation_attempt_2.json
+[2026-06-27 08:08:08] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/FULFILLMENT/1
+[2026-06-27 08:20:17] starting VAT Transactions Report store: KKaccessory-UK-EU (attempt 1/2)
+[2026-06-27 08:20:34] KKaccessory-UK-EU: session fingerprint {"browserName":"KKaccessory-UK-EU","browserId":"26733176359918","browserOauth":"QpYz/d/iKY6M77gPDIqKAw==","browserIp":"176.58.100.240","siteId":"4","platformId":"1","storeUsername":"kkaccessory@aliyun.com","tags":"KKA"}
+[2026-06-27 08:20:35] KKaccessory-UK-EU: created a clean Seller Central tab because existing tabs were extension pages
+[2026-06-27 08:20:43] KKaccessory-UK-EU: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 08:20:43] KKaccessory-UK-EU: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 08:20:46] KKaccessory-UK-EU: handling Amazon login/verification page (step 2, no title)
+[2026-06-27 08:20:51] KKaccessory-UK-EU: handling Amazon login/verification page (step 3, no title)
+[2026-06-27 08:20:53] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, Two-Step Verification)
+[2026-06-27 08:20:55] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 08:21:12] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 08:22:27] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:22:49] KKaccessory-UK-EU: VAT Transactions Report controls found at https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:22:49] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:22:51] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:22:54] KKaccessory-UK-EU: clicked Request .csv Download
+[2026-06-27 08:25:55] kka_csv_fresh_row_timeout: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_csv_fresh_row_timeout.json
+[2026-06-27 08:25:55] KKaccessory-UK-EU: first pass .csv failed: KKaccessory-UK-EU: no fresh top Amazon VAT Transactions Report row appeared after requesting .csv
+[2026-06-27 08:25:55] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:25:57] KKaccessory-UK-EU: clicked Request .txt Download
+[2026-06-27 08:28:59] kka_txt_fresh_row_timeout: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_txt_fresh_row_timeout.json
+[2026-06-27 08:28:59] KKaccessory-UK-EU: first pass .txt failed: KKaccessory-UK-EU: no fresh top Amazon VAT Transactions Report row appeared after requesting .txt
+[2026-06-27 08:28:59] KKaccessory-UK-EU: retrying .csv after first pass failure
+[2026-06-27 08:28:59] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:29:01] KKaccessory-UK-EU: clicked Request .csv Download
+[2026-06-27 08:32:44] starting VAT Transactions Report store: KKaccessory-UK-EU (attempt 1/2)
+[2026-06-27 08:33:04] KKaccessory-UK-EU: session fingerprint {"browserName":"KKaccessory-UK-EU","browserId":"26733176359918","browserOauth":"QpYz/d/iKY6M77gPDIqKAw==","browserIp":"176.58.100.240","siteId":"4","platformId":"1","storeUsername":"kkaccessory@aliyun.com","tags":"KKA"}
+[2026-06-27 08:33:04] KKaccessory-UK-EU: created a clean Seller Central tab because existing tabs were extension pages
+[2026-06-27 08:33:13] KKaccessory-UK-EU: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 08:33:13] KKaccessory-UK-EU: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 08:33:17] KKaccessory-UK-EU: handling Amazon login/verification page (step 2, no title)
+[2026-06-27 08:33:22] KKaccessory-UK-EU: handling Amazon login/verification page (step 3, no title)
+[2026-06-27 08:33:23] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, Two-Step Verification)
+[2026-06-27 08:33:26] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 08:33:43] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle

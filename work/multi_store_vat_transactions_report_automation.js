@@ -42,6 +42,7 @@ const STORE_CONFIGS = {
 const STORE_ORDER = ['kka', 'kk'];
 const ONLY_STORE = (process.env.AMZ_VAT_ONLY_STORE || '').trim().toLowerCase();
 const REPORT_PAGE_CANDIDATES = [
+  '/reportcentral/VAT_TRANSACTION/1',
   '/reportcentral/FULFILLMENT/1',
   '/reportcentral/FULFILLMENT_BY_AMAZON/1',
   '/reportcentral/FBA/1',
@@ -113,6 +114,26 @@ async function humanClick(page, locator, options = {}) {
   await humanPause(options.minPause ?? 0, options.maxPause ?? 2500);
   await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2, { steps: randomInt(8, 16) });
   await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+}
+
+async function clickKatButtonBySelector(page, selector) {
+  return await page.evaluate(sel => {
+    const visible = el => {
+      const rect = el.getBoundingClientRect();
+      const style = window.getComputedStyle(el);
+      return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
+    };
+    const host = [...document.querySelectorAll(sel)].find(visible);
+    if (!host) return false;
+    host.scrollIntoView({ block: 'center', inline: 'center' });
+    const innerButton = host.shadowRoot?.querySelector('button:not([disabled]), [role="button"]:not([disabled])');
+    if (innerButton) {
+      innerButton.click();
+      return true;
+    }
+    host.click();
+    return true;
+  }, selector).catch(() => false);
 }
 
 async function gotoDomContentLoaded(page, url) {
@@ -639,9 +660,14 @@ async function clickNavigationText(page, pattern, label) {
 async function pageHasVatReportControls(page) {
   return await page.evaluate(reportName => {
     const text = document.body?.innerText || '';
-    return new RegExp(reportName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(text)
-      && /Request\s*\.csv\s*Download/i.test(text)
-      && /Request\s*\.txt\s*Download/i.test(text);
+    const hasReportName = new RegExp(reportName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(text);
+    const hasKatRequests = Boolean(
+      document.querySelector('kat-button[label*="Request .csv Download"], kat-button[value="CSV"]')
+      && document.querySelector('kat-button[label*="Request .txt Download"], kat-button[value="TSV"]')
+    );
+    const hasTextRequests = /Request\s*\.csv\s*Download/i.test(text) && /Request\s*\.txt\s*Download/i.test(text);
+    const onVatUrl = /\/reportcentral\/VAT_TRANSACTION\//i.test(location.pathname);
+    return hasReportName && (hasKatRequests || hasTextRequests || onVatUrl);
   }, REPORT_NAME).catch(() => false);
 }
 
@@ -708,6 +734,7 @@ function monthNames(month) {
 function targetMonthLabels() {
   const [longMonth, shortMonth] = monthNames(REPORT_MONTH);
   const lastDay = new Date(Date.UTC(REPORT_YEAR, REPORT_MONTH, 0)).getUTCDate();
+  const shortYear = String(REPORT_YEAR).slice(-2);
   return [
     `${longMonth} ${REPORT_YEAR}`,
     `${longMonth}, ${REPORT_YEAR}`,
@@ -722,7 +749,13 @@ function targetMonthLabels() {
     `${REPORT_MONTH_PADDED}/01/${REPORT_YEAR}`,
     `${REPORT_YEAR}-${REPORT_MONTH_PADDED}-01`,
     `${lastDay}/${REPORT_MONTH_PADDED}/${REPORT_YEAR}`,
+    `${pad2(lastDay)}/${REPORT_MONTH_PADDED}/${REPORT_YEAR}`,
+    `${lastDay}/${REPORT_MONTH_PADDED}/${shortYear}`,
+    `${pad2(lastDay)}/${REPORT_MONTH_PADDED}/${shortYear}`,
     `${REPORT_MONTH_PADDED}/${lastDay}/${REPORT_YEAR}`,
+    `${REPORT_MONTH_PADDED}/${pad2(lastDay)}/${REPORT_YEAR}`,
+    `${REPORT_MONTH_PADDED}/${lastDay}/${shortYear}`,
+    `${REPORT_MONTH_PADDED}/${pad2(lastDay)}/${shortYear}`,
     `${REPORT_YEAR}-${REPORT_MONTH_PADDED}-${pad2(lastDay)}`,
   ];
 }
@@ -734,6 +767,37 @@ function rowMatchesTargetMonth(text) {
 
 async function selectEventMonth(page, store) {
   const labels = targetMonthLabels();
+  const selectedKat = await page.evaluate(labelsToTry => {
+    const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const labels = labelsToTry.map(normalize);
+    const dropdowns = [...document.querySelectorAll('kat-dropdown')];
+    for (const dropdown of dropdowns) {
+      const context = `${dropdown.getAttribute('label') || ''} ${dropdown.getAttribute('name') || ''} ${dropdown.getAttribute('aria-label') || ''}`;
+      if (!/event month|month/i.test(context)) continue;
+      let options = [];
+      try {
+        options = JSON.parse(dropdown.getAttribute('options') || '[]');
+      } catch {
+        options = [];
+      }
+      const option = options.find(item => labels.some(label => normalize(item.name).includes(label) || normalize(item.value).includes(label)));
+      if (!option) continue;
+      dropdown.value = option.value;
+      dropdown.setAttribute('value', option.value);
+      dropdown.dispatchEvent(new Event('input', { bubbles: true }));
+      dropdown.dispatchEvent(new Event('change', { bubbles: true }));
+      dropdown.dispatchEvent(new CustomEvent('change', { bubbles: true, detail: { value: option.value, name: option.name } }));
+      return { text: option.name, value: option.value };
+    }
+    return null;
+  }, labels).catch(() => null);
+
+  if (selectedKat) {
+    log(`${store.displayName}: selected Event Month ${selectedKat.text || selectedKat.value}`);
+    await sleep(1200);
+    return;
+  }
+
   const selectedNative = await page.evaluate(labelsToTry => {
     const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
     const labels = labelsToTry.map(normalize);
@@ -790,15 +854,28 @@ async function getTopVatReportRow(page) {
       return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
     };
     const clean = value => String(value || '').replace(/\s+/g, ' ').trim();
+    const deepText = el => {
+      if (!el) return '';
+      const own = [
+        el.innerText,
+        el.textContent,
+        el.getAttribute?.('label'),
+        el.getAttribute?.('value'),
+        el.getAttribute?.('aria-label'),
+        el.getAttribute?.('title'),
+      ].filter(Boolean).join(' ');
+      const shadow = el.shadowRoot ? clean(el.shadowRoot.textContent || '') : '';
+      return clean(`${own} ${shadow}`);
+    };
     const rows = [...document.querySelectorAll(selector)];
     for (let domIndex = 0; domIndex < rows.length; domIndex += 1) {
       const row = rows[domIndex];
       if (!visible(row)) continue;
-      const text = clean(row.innerText || row.textContent || '');
+      const text = deepText(row);
       if (!/Amazon VAT Transactions Report/i.test(text)) continue;
-      const actionText = [...row.querySelectorAll('button,a,[role="button"],input[type="button"],input[type="submit"]')]
+      const actionText = [...row.querySelectorAll('button,a,[role="button"],input[type="button"],input[type="submit"],kat-button')]
         .filter(visible)
-        .map(el => clean(el.innerText || el.textContent || el.value || el.getAttribute('aria-label') || ''))
+        .map(el => deepText(el))
         .join(' | ');
       return {
         domIndex,
@@ -814,6 +891,14 @@ async function getTopVatReportRow(page) {
 }
 
 async function clickRequestButton(page, store, kind) {
+  const katSelector = kind === 'csv'
+    ? 'kat-button[label="Request .csv Download"], kat-button[value="CSV"]'
+    : 'kat-button[label="Request .txt Download"], kat-button[value="TSV"]';
+  if (await clickKatButtonBySelector(page, katSelector)) {
+    log(`${store.displayName}: clicked Request .${kind} Download`);
+    return;
+  }
+
   const pattern = kind === 'csv'
     ? /Request\s*\.csv\s*Download/i
     : /Request\s*\.txt\s*Download/i;
@@ -881,14 +966,32 @@ async function waitForNewDownloadFile(beforeFiles, timeoutMs = 90000) {
 async function clickDownloadForTopRow(page, store, kind, topRow, finalPath) {
   const row = page.locator(ROW_SELECTOR).nth(topRow.domIndex);
   const downloadControl = row.locator('a:has-text("Download"), button:has-text("Download"), [role="button"]:has-text("Download"), input[value*="Download"]').first();
+  const katDownload = row.locator('kat-button[label="Download"]').first();
+  const hasKatDownload = await katDownload.isVisible({ timeout: 10000 }).catch(() => false);
   if (!await downloadControl.isVisible({ timeout: 10000 }).catch(() => false)) {
-    await dumpPageState(page, `${store.key}_${kind}_download_button_missing`, { store: store.displayName, kind, topRow });
-    throw new Error(`${store.displayName}: Download button is not visible on newest .${kind} row`);
+    if (!hasKatDownload) {
+      await dumpPageState(page, `${store.key}_${kind}_download_button_missing`, { store: store.displayName, kind, topRow });
+      throw new Error(`${store.displayName}: Download button is not visible on newest .${kind} row`);
+    }
   }
 
   const beforeFiles = new Set(fs.existsSync(DOWNLOAD_DIR) ? fs.readdirSync(DOWNLOAD_DIR) : []);
   const downloadPromise = page.waitForEvent('download', { timeout: 90000 }).catch(() => null);
-  await humanClick(page, downloadControl, { minPause: 500, maxPause: 1800 });
+  if (hasKatDownload) {
+    const clicked = await katDownload.evaluate(host => {
+      host.scrollIntoView({ block: 'center', inline: 'center' });
+      const innerButton = host.shadowRoot?.querySelector('button:not([disabled]), [role="button"]:not([disabled])');
+      if (innerButton) {
+        innerButton.click();
+        return true;
+      }
+      host.click();
+      return true;
+    }).catch(() => false);
+    if (!clicked) await humanClick(page, katDownload, { minPause: 500, maxPause: 1800 });
+  } else {
+    await humanClick(page, downloadControl, { minPause: 500, maxPause: 1800 });
+  }
   const download = await downloadPromise;
   if (download) return await saveDownloadToFinal(download, finalPath);
 
