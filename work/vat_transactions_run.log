@@ -987,3 +987,76 @@ Manage seller-f
 [2026-06-27 08:33:23] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, Two-Step Verification)
 [2026-06-27 08:33:26] OTP autofilled by Ziniao; submitting immediately (cycle 1)
 [2026-06-27 08:33:43] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 08:34:58] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:35:20] KKaccessory-UK-EU: VAT Transactions Report controls found at https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:35:20] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:35:21] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:35:23] KKaccessory-UK-EU: clicked Request .csv Download
+[2026-06-27 08:35:26] KKaccessory-UK-EU: newest Amazon VAT Transactions Report row appeared for .csv; status=In Progress
+[2026-06-27 08:35:26] KKaccessory-UK-EU: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:35:50] KKaccessory-UK-EU: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:36:11] kka_csv_download_button_missing: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_csv_download_button_missing.json
+[2026-06-27 08:36:11] KKaccessory-UK-EU: first pass .csv failed: KKaccessory-UK-EU: Download button is not visible on newest .csv row
+[2026-06-27 08:36:11] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:36:12] KKaccessory-UK-EU: clicked Request .txt Download
+[2026-06-27 08:36:15] KKaccessory-UK-EU: newest Amazon VAT Transactions Report row appeared for .txt; status=In Progress
+[2026-06-27 08:36:15] KKaccessory-UK-EU: .txt row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:36:57] kka_txt_download_button_missing: saved debug snapshot to C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation\work\kka_txt_download_button_missing.json
+[2026-06-27 08:36:57] KKaccessory-UK-EU: first pass .txt failed: KKaccessory-UK-EU: Download button is not visible on newest .txt row
+[2026-06-27 08:36:57] KKaccessory-UK-EU: retrying .csv after first pass failure
+[2026-06-27 08:36:57] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:36:59] KKaccessory-UK-EU: clicked Request .csv Download
+[2026-06-27 08:37:02] KKaccessory-UK-EU: newest Amazon VAT Transactions Report row appeared for .csv; status=In Progress
+[2026-06-27 08:37:02] KKaccessory-UK-EU: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:38:26] starting VAT Transactions Report store: KKaccessory-UK-EU (attempt 1/2)
+[2026-06-27 08:38:52] KKaccessory-UK-EU: session fingerprint {"browserName":"KKaccessory-UK-EU","browserId":"26733176359918","browserOauth":"QpYz/d/iKY6M77gPDIqKAw==","browserIp":"176.58.100.240","siteId":"4","platformId":"1","storeUsername":"kkaccessory@aliyun.com","tags":"KKA"}
+[2026-06-27 08:38:52] KKaccessory-UK-EU: using existing Amazon tab https://sellercentral.amazon.co.uk/ap/signin?openid.pape.preferred_auth_policies=Policy15&openid.pape.max_auth_age=300&openid.return_to=https%3A%2F%2Fsellercentral.amazon.co.uk%2Fhome&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=sc_uk_amazon_v2&openid.mode=checkid_setup&intercept=false&language=en_GB&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=sc_amazon_v3_unified&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&ssoResponse=eyJ6aXAiOiJERUYiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiQTI1NktXIn0.D2-6GgeY8tYz3J1wHzAk0PT97JtTUFUZU4fryP_8myPXHsllLiwSeA.EIfzycskyDs6ys6o.jSaX4SzCXgOvJRVNqMIWGPDdHGJLl2taXhyrAivVerTilev-7mVNdvYdw_6fXAOBkYkbMrjyLKQ1YdZlI5D2Ju41qHeNFMF4Q_tWYBjSEhZ_o6xHIWcnn-tsXpLClR8Vftmi09XyZoJXF1xX_rScJzMDK1NqwnHXdXvktu_0efvE9MC19nvV781bVvevqEGzcIzscVmQ.1A-SInZL1vZYfpulw_21dw
+[2026-06-27 08:38:57] KKaccessory-UK-EU: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 08:38:57] KKaccessory-UK-EU: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 08:39:01] KKaccessory-UK-EU: handling Amazon login/verification page (step 2, Amazon Sign In)
+[2026-06-27 08:39:04] KKaccessory-UK-EU: handling Amazon login/verification page (step 3, no title)
+[2026-06-27 08:39:06] KKaccessory-UK-EU: handling Amazon login/verification page (step 4, Two-Step Verification)
+[2026-06-27 08:39:10] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 08:39:27] KKaccessory-UK-EU: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 08:40:42] KKaccessory-UK-EU: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:41:04] KKaccessory-UK-EU: VAT Transactions Report controls found at https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:41:04] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:41:06] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:41:07] KKaccessory-UK-EU: clicked Request .csv Download
+[2026-06-27 08:41:10] KKaccessory-UK-EU: newest Amazon VAT Transactions Report row appeared for .csv; status=In Progress
+[2026-06-27 08:41:10] KKaccessory-UK-EU: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:41:53] KKaccessory-UK-EU: downloaded .csv VAT Transactions Report -> C:\Users\MY-PC-Roman02\WPSDrive\1455403809\WPS企业云盘\明洋科技\团队文档\系统自动化文件集\数据\202605国外VAT\KKA亚马逊增值税交易报告.csv
+[2026-06-27 08:41:53] KKaccessory-UK-EU: selected Event Month May 2026
+[2026-06-27 08:41:54] KKaccessory-UK-EU: clicked Request .txt Download
+[2026-06-27 08:41:57] KKaccessory-UK-EU: newest Amazon VAT Transactions Report row appeared for .txt; status=In Progress
+[2026-06-27 08:41:57] KKaccessory-UK-EU: .txt row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:42:22] KKaccessory-UK-EU: .txt row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:42:44] KKaccessory-UK-EU: downloaded .txt VAT Transactions Report -> C:\Users\MY-PC-Roman02\WPSDrive\1455403809\WPS企业云盘\明洋科技\团队文档\系统自动化文件集\数据\202605国外VAT\KKA亚马逊增值税交易报告.txt
+[2026-06-27 08:42:45] finished VAT Transactions Report store: KKaccessory-UK-EU
+[2026-06-27 08:42:45] starting VAT Transactions Report store: KK老店 (attempt 1/2)
+[2026-06-27 08:43:08] KK老店: session fingerprint {"browserName":"KK老店","browserId":"16581237558314","browserOauth":"vmohYikhtQdrOYdm3SsE/Q==","browserIp":"18.162.160.133","siteId":"1","platformId":"1","storeUsername":"service@kronekalpasmos.com","tags":"KK老店"}
+[2026-06-27 08:43:08] KK老店: using existing Amazon tab https://sellercentral.amazon.com/ap/signin?openid.pape.preferred_auth_policies=Policy15&openid.pape.max_auth_age=300&openid.return_to=https%3A%2F%2Fsellercentral.amazon.com%2Fhome&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=sc_na_amazon_v2&openid.mode=checkid_setup&intercept=false&language=en_US&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&pageId=sc_amazon_v3_unified&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&ssoResponse=eyJ6aXAiOiJERUYiLCJlbmMiOiJBMjU2R0NNIiwiYWxnIjoiQTI1NktXIn0.2ozGceaN1lcoxVylWPtuZ4EUtPnm_pGtq_jOIG_-nEBW0kWF4x1Rtg.N45ZOmSaEY0CFfCE.9tUfLVIj7FA_t5CkjY3Fg-bJ4qwrt7IVk_lVbgJf7ziVtJiBb6hTjWhWcM4TRgD6DuSK2Fj49cP6hejffBuISjYCMi5TJpMe3ez4wCxGt3XhqsqVsd7Qe1EMDk55DfWuXyAxfYCsS69M6A-lvMMHY3qb2vVm3rbYdG6eF9OLYWFVacBdIm02zx3R0ZycZQBtIY1482eyFoQ.8SywNDpirp2tq7ubsiY7UA
+[2026-06-27 08:43:22] KK老店: handling Amazon login/verification page (step 1, Amazon Sign In)
+[2026-06-27 08:43:22] KK老店: Amazon email already filled by Ziniao/browser; clicking Continue
+[2026-06-27 08:43:26] KK老店: handling Amazon login/verification page (step 2, Amazon Sign In)
+[2026-06-27 08:43:30] KK老店: handling Amazon login/verification page (step 3, no title)
+[2026-06-27 08:43:31] KK老店: handling Amazon login/verification page (step 4, Two-Step Verification)
+[2026-06-27 08:43:35] OTP autofilled by Ziniao; submitting immediately (cycle 1)
+[2026-06-27 08:43:52] KK老店: selected United Kingdom; waiting 75 seconds for Amazon marketplace redirect to settle
+[2026-06-27 08:45:07] KK老店: trying Fulfilment Reports candidate https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:45:12] KK老店: VAT Transactions Report controls found at https://sellercentral.amazon.co.uk/reportcentral/VAT_TRANSACTION/1
+[2026-06-27 08:45:12] KK老店: selected Event Month May 2026
+[2026-06-27 08:45:14] KK老店: selected Event Month May 2026
+[2026-06-27 08:45:15] KK老店: clicked Request .csv Download
+[2026-06-27 08:45:18] KK老店: newest Amazon VAT Transactions Report row appeared for .csv; status=In Progress
+[2026-06-27 08:45:18] KK老店: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:45:44] KK老店: .csv row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:46:07] KK老店: downloaded .csv VAT Transactions Report -> C:\Users\MY-PC-Roman02\WPSDrive\1455403809\WPS企业云盘\明洋科技\团队文档\系统自动化文件集\数据\202605国外VAT\KK亚马逊增值税交易报告.csv
+[2026-06-27 08:46:07] KK老店: selected Event Month May 2026
+[2026-06-27 08:46:08] KK老店: clicked Request .txt Download
+[2026-06-27 08:46:11] KK老店: newest Amazon VAT Transactions Report row appeared for .txt; status=In Progress
+[2026-06-27 08:46:11] KK老店: .txt row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:46:36] KK老店: .txt row still waiting; action/status=Cancel Cancel
+[2026-06-27 08:46:59] KK老店: downloaded .txt VAT Transactions Report -> C:\Users\MY-PC-Roman02\WPSDrive\1455403809\WPS企业云盘\明洋科技\团队文档\系统自动化文件集\数据\202605国外VAT\KK亚马逊增值税交易报告.txt
+[2026-06-27 08:47:00] finished VAT Transactions Report store: KK老店
+[2026-06-27 08:47:00] completed VAT Transactions Report for all stores

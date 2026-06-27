@@ -967,7 +967,16 @@ async function clickDownloadForTopRow(page, store, kind, topRow, finalPath) {
   const row = page.locator(ROW_SELECTOR).nth(topRow.domIndex);
   const downloadControl = row.locator('a:has-text("Download"), button:has-text("Download"), [role="button"]:has-text("Download"), input[value*="Download"]').first();
   const katDownload = row.locator('kat-button[label="Download"]').first();
-  const hasKatDownload = await katDownload.isVisible({ timeout: 10000 }).catch(() => false);
+  const hasKatDownload = await page.evaluate(({ selector, domIndex }) => {
+    const visible = el => {
+      const rect = el.getBoundingClientRect();
+      const style = window.getComputedStyle(el);
+      return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
+    };
+    const rows = [...document.querySelectorAll(selector)];
+    const target = rows[domIndex];
+    return Boolean(target && [...target.querySelectorAll('kat-button[label="Download"]')].some(visible));
+  }, { selector: ROW_SELECTOR, domIndex: topRow.domIndex }).catch(() => false);
   if (!await downloadControl.isVisible({ timeout: 10000 }).catch(() => false)) {
     if (!hasKatDownload) {
       await dumpPageState(page, `${store.key}_${kind}_download_button_missing`, { store: store.displayName, kind, topRow });
@@ -978,7 +987,17 @@ async function clickDownloadForTopRow(page, store, kind, topRow, finalPath) {
   const beforeFiles = new Set(fs.existsSync(DOWNLOAD_DIR) ? fs.readdirSync(DOWNLOAD_DIR) : []);
   const downloadPromise = page.waitForEvent('download', { timeout: 90000 }).catch(() => null);
   if (hasKatDownload) {
-    const clicked = await katDownload.evaluate(host => {
+    const clicked = await page.evaluate(({ selector, domIndex }) => {
+      const visible = el => {
+        const rect = el.getBoundingClientRect();
+        const style = window.getComputedStyle(el);
+        return rect.width > 0 && rect.height > 0 && style.visibility !== 'hidden' && style.display !== 'none';
+      };
+      const rows = [...document.querySelectorAll(selector)];
+      const target = rows[domIndex];
+      if (!target) return false;
+      const host = [...target.querySelectorAll('kat-button[label="Download"]')].find(visible);
+      if (!host) return false;
       host.scrollIntoView({ block: 'center', inline: 'center' });
       const innerButton = host.shadowRoot?.querySelector('button:not([disabled]), [role="button"]:not([disabled])');
       if (innerButton) {
@@ -987,7 +1006,7 @@ async function clickDownloadForTopRow(page, store, kind, topRow, finalPath) {
       }
       host.click();
       return true;
-    }).catch(() => false);
+    }, { selector: ROW_SELECTOR, domIndex: topRow.domIndex }).catch(() => false);
     if (!clicked) await humanClick(page, katDownload, { minPause: 500, maxPause: 1800 });
   } else {
     await humanClick(page, downloadControl, { minPause: 500, maxPause: 1800 });

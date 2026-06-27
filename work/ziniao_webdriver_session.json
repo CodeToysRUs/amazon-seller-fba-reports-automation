@@ -1,51 +1,51 @@
 {
-  "storeKey": "kka",
-  "storeName": "KKaccessory-UK-EU",
-  "port": 55118,
-  "pid": 8020,
+  "storeKey": "kk",
+  "storeName": "KK老店",
+  "port": 56038,
+  "pid": 35764,
   "targetYear": 2026,
   "targetMonth": 5,
   "monthDir": "C:\\Users\\MY-PC-Roman02\\WPSDrive\\1455403809\\WPS企业云盘\\明洋科技\\团队文档\\系统自动化文件集\\数据\\202605国外VAT",
   "downloadDir": "C:\\Users\\MY-PC-Roman02\\WPSDrive\\1455403809\\WPS企业云盘\\明洋科技\\团队文档\\系统自动化文件集\\数据\\202605国外VAT\\_download",
   "targetBrowser": {
-    "browserOauth": "QpYz/d/iKY6M77gPDIqKAw==",
-    "browserId": 26733176359918,
-    "browserName": "KKaccessory-UK-EU",
-    "browserIp": "176.58.100.240",
-    "siteId": 4,
+    "browserOauth": "vmohYikhtQdrOYdm3SsE/Q==",
+    "browserId": 16581237558314,
+    "browserName": "KK老店",
+    "browserIp": "18.162.160.133",
+    "siteId": 1,
     "isExpired": false,
     "proxyType": 1,
     "isDynamic": false,
-    "store_username": "kkaccessory@aliyun.com",
+    "store_username": "service@kronekalpasmos.com",
     "tags": [
-      "KKA"
+      "KK老店"
     ],
     "platform_id": 1,
-    "platform_name": "亚马逊-英国"
+    "platform_name": "亚马逊-美国"
   },
   "storeSelector": {
-    "browserOauth": "QpYz/d/iKY6M77gPDIqKAw=="
+    "browserOauth": "vmohYikhtQdrOYdm3SsE/Q=="
   },
   "startBrowser": {
     "action": "startBrowser",
-    "requestId": "cfaed3f9-260b-48a8-a6d3-4873015da392",
+    "requestId": "2f67d66f-a550-4d59-bdba-7a9ac33aa1ae",
     "statusCode": 0,
     "err": "",
-    "browserOauth": "QpYz/d/iKY6M77gPDIqKAw==",
-    "ip": "176.58.100.240",
+    "browserOauth": "vmohYikhtQdrOYdm3SsE/Q==",
+    "ip": "18.162.160.133",
     "isDynamicIp": false,
     "browserPath": "C:\\Users\\MY-PC-Roman02\\AppData\\Roaming\\ziniaobrowser\\env-kit\\Core\\chrome_64_142.1.2.74",
     "downloadPath": "C:\\Users\\MY-PC-Roman02\\WPSDrive\\1455403809\\WPS企业云盘\\明洋科技\\团队文档\\系统自动化文件集\\数据\\202605国外VAT\\_download",
-    "userData": "C:\\Users\\MY-PC-Roman02\\AppData\\Roaming\\ziniaobrowser\\userdata\\chrome_anonymous_26733176359918",
-    "launcherPage": "https://sellercentral.amazon.co.uk/home",
-    "debuggingPort": 49311,
+    "userData": "C:\\Users\\MY-PC-Roman02\\AppData\\Roaming\\ziniaobrowser\\userdata\\chrome_anonymous_16581237558314",
+    "launcherPage": "https://sellercentral.amazon.com/home",
+    "debuggingPort": 37575,
     "reportPluginId": "",
     "duplicate": 0,
     "proxyTag": null,
     "proxyType": 1,
-    "mainHandle": 11211240,
+    "mainHandle": 36506878,
     "core_type": 0,
     "core_version": "142.1.2.74",
-    "ipDetectionPage": "chrome-extension://mkfgckhndbdgfboedklbofpmjogmmhnh/index.html"
+    "ipDetectionPage": "chrome-extension://gmgchmkceccadkbcnkfdgfmcgpniaaaa/index.html"
   }
 }
