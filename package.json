@@ -1,0 +1,13 @@
+{
+  "name": "amazon-seller-fba-reports-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check work/multi_store_vat_transactions_report_automation.js",
+    "vat-transactions": "node work/multi_store_vat_transactions_report_automation.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.61.0"
+  }
+}

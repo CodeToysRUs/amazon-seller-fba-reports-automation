@@ -1,0 +1,56 @@
+Amazon Seller FBA Reports Automation 使用说明
+==========================================
+
+项目位置：
+C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation
+
+用途：
+自动使用紫鸟浏览器登录 Amazon Seller Central，在 Amazon Fulfilment Reports 页面请求并下载上一个完整自然月的 Amazon VAT Transactions Report。
+
+重要规则：
+1. 必须使用紫鸟浏览器，不允许使用普通 Chrome 或 Edge。
+2. 先运行 KKaccessory-UK-EU。
+3. 跑完 KKaccessory-UK-EU 后必须完全关闭紫鸟。
+4. 再重新打开紫鸟运行 KK老店。
+5. 两个店铺必须使用不同的紫鸟设备信息和设备归属。
+6. 同一个店铺内站点切换可以不关闭紫鸟，默认优先英国站点。
+7. 必须通过 Request .csv Download 和 Request .txt Download 请求新报告，不能下载列表中原有旧报告。
+
+运行命令：
+Set-Location "C:\Users\MY-PC-Roman02\Documents\亚马逊发票、增值税交易报告（上月）\amazon-seller-fba-reports-automation"
+npm run vat-transactions
+
+输出位置：
+C:\Users\MY-PC-Roman02\WPSDrive\1455403809\WPS企业云盘\明洋科技\团队文档\系统自动化文件集\数据\YYYYMM国外VAT
+
+输出文件：
+KKA亚马逊增值税交易报告.csv
+KKA亚马逊增值税交易报告.txt
+KK亚马逊增值税交易报告.csv
+KK亚马逊增值税交易报告.txt
+
+可选：指定月份
+$env:AMZ_VAT_TARGET_YEAR="2026"
+$env:AMZ_VAT_TARGET_MONTH="5"
+npm run vat-transactions
+
+可选：只跑一个店铺
+$env:AMZ_VAT_ONLY_STORE="kka"
+npm run vat-transactions
+
+$env:AMZ_VAT_ONLY_STORE="kk"
+npm run vat-transactions
+
+可选：只验证页面，不请求报告
+$env:AMZ_VAT_DRY_RUN="1"
+npm run vat-transactions
+
+日志：
+work\vat_transactions_run.log
+work\kka_vat_transactions_session.json
+work\kk_vat_transactions_session.json
+目标月份目录\VAT交易报告下载记录.txt
+
+技术校验：
+npm run check
+python ".\work\ziniao_webdriver_probe.py"
